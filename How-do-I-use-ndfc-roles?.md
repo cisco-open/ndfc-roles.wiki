@@ -1,4 +1,6 @@
-The main playbooks, which create the two fabrics and the MSD fabric are located in the top-level directory:
+# The main playbooks
+
+These create the two fabrics and the MSD fabric and are located in the top-level directory:
 
 Ref | Playbook | Description
 --- | -------- | -----------
@@ -8,7 +10,7 @@ Ref | Playbook | Description
 
 Hence, you should use either (1 and 2) OR 3 (which creates 1 and 2, but with MSD connectivity).  That is, (1 and 2) are mutually exclusive to 3.
 
-These playbooks leverage the following included Roles:
+# Roles used by the main playbooks
 
 ```bash
 ndfc_rest_config_deploy_all
@@ -27,4 +29,7 @@ ndfc_rest_fabric_msd_create
 msdc_rest_fabric_msd_child_add
 ```
 
+# What are the other roles for?
+
 The remaining Roles are provided as examples which facilitate various day2 ops.
+
