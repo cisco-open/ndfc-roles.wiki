@@ -16,24 +16,35 @@ The main playbooks read an inventory located in **[ndfc_common](https://github.c
 
 # Roles used by the main playbooks
 
-```bash
-ndfc_rest_config_deploy_all
-ndfc_device_merged
-ndfc_rest_fabric_create
-ndfc_network_replaced_all
-ndfc_policy_vrf_rt_import_loop
-ndfc_rest_vpc_create
-ndfc_vpc_interface_merged_all
-```
+Role                           | Description
+------------                   | -----------
+[ndfc_device_merged] | Merge a device into a fabric, given ``fabric_name``, ``device_name``
+[ndfc_network_replaced_all] | Replace all networks within a fabric, given ``fabric_name``
+[ndfc_policy_vrf_rt_import_loop] | Import a vrf's route-targets into another vrf on a list of devices in a fabric, given ``fabric_name``, and a list of ``device_name``
+[ndfc_rest_config_deploy_all] | NDFC REST API POST calls to config-save and config-deploy for a fabric, given ``fabric_name``
+[ndfc_rest_fabric_create] | Create a fabric, given ``fabric_name``
+[ndfc_rest_vpc_create] | Create a VPC pair, given ``fabric_name``, ``vpc_name``
+[ndfc_vpc_interface_merged_all] | Create (merge) all vpc interfaces for a vpc pair, given ``fabric_name``, ``vpc_name``
+
 
 And, in the case of MSD, the following additional Roles are used:
 
-```bash
-ndfc_rest_fabric_msd_create
-msdc_rest_fabric_msd_child_add
-```
+Role                           | Description
+------------                   | -----------
+[ndfc_rest_fabric_msd_child_add] | Add a child fabric to an MSD fabric, given ``child_fabric``, and ``msd_fabric``
+[ndfc_rest_fabric_msd_create] | Create a multi-side domain fabric, given ``msd_fabric``
+
 
 # What are the other roles for?
 
 The remaining Roles are provided as examples which facilitate various day2 ops.
 
+[ndfc_device_merged]: https://github.com/allenrobel/ndfc-roles/tree/master/roles/ndfc_device_merged
+[ndfc_network_replaced_all]: https://github.com/allenrobel/ndfc-roles/tree/master/roles/ndfc_network_replaced_all
+[ndfc_policy_vrf_rt_import_loop]: https://github.com/allenrobel/ndfc-roles/tree/master/roles/ndfc_policy_vrf_rt_import_loop
+[ndfc_rest_config_deploy_all]: https://github.com/allenrobel/ndfc-roles/tree/master/roles/ndfc_rest_config_deploy_all
+[ndfc_rest_fabric_create]: https://github.com/allenrobel/ndfc-roles/tree/master/roles/ndfc_rest_fabric_create
+[ndfc_rest_vpc_create]: https://github.com/allenrobel/ndfc-roles/tree/master/roles/ndfc_rest_vpc_create
+[ndfc_vpc_interface_merged_all]: https://github.com/allenrobel/ndfc-roles/tree/master/roles/ndfc_vpc_interface_merged_all
+[ndfc_rest_fabric_msd_child_add]: https://github.com/allenrobel/ndfc-roles/tree/master/roles/ndfc_rest_fabric_msd_child_add
+[ndfc_rest_fabric_msd_create]: https://github.com/allenrobel/ndfc-roles/tree/master/roles/ndfc_rest_fabric_msd_create
