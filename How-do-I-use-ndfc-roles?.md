@@ -12,7 +12,7 @@ Hence, you should use either (1 and 2) OR 3 (which creates 1 and 2, but with MSD
 
 # Inventory
 
-The main playbooks read an inventory located in ``ndfc_common/vars/main.yml``.  You'll want to edit this to match the number of leafs, spines, and border gateways in your topology.  You'll also change various details of the configuration to suit your requirements here.  See **[ndfc_common/README.md](https://github.com/allenrobel/ndfc-roles/blob/master/roles/ndfc_common/README.md)**. for details.
+The main playbooks read an inventory located in **[ndfc_common](https://github.com/allenrobel/ndfc-roles/blob/master/roles/ndfc_common)**.  You'll want to edit this to match the number of leafs, spines, and border gateways in your topology.  You'll also change various details of the configuration to suit your requirements here.  See **[ndfc_common/README.md](https://github.com/allenrobel/ndfc-roles/blob/master/roles/ndfc_common/README.md)**. for details.
 
 # Roles used by the main playbooks
 
