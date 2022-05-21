@@ -37,7 +37,7 @@ Role                           | Description
 
 # What are the other roles for?
 
-The remaining Roles are provided as examples which facilitate various day2 ops.
+The remaining Roles are provided as examples which facilitate various day2 ops, such as deleting a device, rediscovering a device, deleting a fabric, etc.
 
 [ndfc_device_merged]: https://github.com/allenrobel/ndfc-roles/tree/master/roles/ndfc_device_merged
 [ndfc_network_replaced_all]: https://github.com/allenrobel/ndfc-roles/tree/master/roles/ndfc_network_replaced_all
