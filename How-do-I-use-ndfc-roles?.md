@@ -16,7 +16,7 @@ The main playbooks read an inventory located in **[ndfc_common](https://github.c
 
 # Roles used by the main playbooks
 
-Below is not an exhaustive list of roles used within the the above playbooks.
+Below is a non-exhaustive list of roles used within the the above playbooks.
 
 Role                           | Description
 ------------                   | -----------
