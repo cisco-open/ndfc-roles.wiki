@@ -16,6 +16,8 @@ The main playbooks read an inventory located in **[ndfc_common](https://github.c
 
 # Roles used by the main playbooks
 
+Below is not an exhaustive list of roles used within the the above playbooks.
+
 Role                           | Description
 ------------                   | -----------
 [ndfc_device_merged] | Merge a device into a fabric, given ``device_name``
@@ -27,7 +29,7 @@ Role                           | Description
 [ndfc_vpc_interface_merged_all] | Create (merge) all vpc interfaces for a vpc pair, given ``vpc_name``
 
 
-And, in the case of MSD, the following additional Roles are used:
+In the case of MSD, the following roles are used:
 
 Role                           | Description
 ------------                   | -----------
