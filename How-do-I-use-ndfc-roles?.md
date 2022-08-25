@@ -20,7 +20,7 @@ Role                           | Description
 ------------                   | -----------
 [ndfc_device_merged] | Merge a device into a fabric, given ``device_name``
 [ndfc_network_replaced_all] | Replace all networks within a fabric, given ``fabric_name``
-[ndfc_policy_vrf_rt_import_evpn_loop] | Import a vrf's route-targets into another vrf on a list of devices in a fabric, given ``fabric_name``, and a list of ``device_name``
+[ndfc_policy_vrf_rt_import_evpn_loop] | Import a vrf's route-targets into another vrf on a list of devices, given a list of ``device_name``
 [ndfc_rest_config_deploy_all] | NDFC REST API POST calls to config-save and config-deploy for a fabric, given ``fabric_name``
 [ndfc_rest_fabric_switch_create] | Create a switch fabric, given ``fabric_name``
 [ndfc_rest_vpc_create] | Create a VPC pair, given ``vpc_name``
